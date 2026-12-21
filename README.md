@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=200&section=header&text=Hi%2C%20I'm%20Ivan%20Cuanico&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Hi, I'm Ivan Cuanico" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=1st+Year+IT+Student;Beginner+coder%2C+learning+by+building;Python+%7C+C%2B%2B+%7C+Web;I+use+Arch+btw+(CachyOS)" alt="1st year IT student" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=1st+Year+IT+Student;Learning+by+building;Python+%7C+C%2B%2B+%7C+Web;I+use+Arch+btw+(CachyOS)" alt="1st year IT student" />
 
 </div>
 
